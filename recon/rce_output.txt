@@ -1,0 +1,22 @@
+=== scandir /var/www ===
+Array
+(
+    [0] => .
+    [1] => ..
+    [2] => flag.txt
+    [3] => html
+)
+=== scandir /var/www/html ===
+Array
+(
+    [0] => .
+    [1] => ..
+    [2] => .htaccess
+    [3] => images
+    [4] => index.php
+    [5] => x.php
+)
+FLAGFILE /var/www/flag.txt => a980d99281a28d638ac68b9bf9453c2b
+
+=== uname ===
+Linux three 4.15.0-189-generic #200-Ubuntu SMP Wed Jun 22 19:53:37 UTC 2022 x86_64
